@@ -1,1 +1,1 @@
-![UML diagram of AMLSynthetic](https://drive.google.com/file/d/0B3ffHiqoMkygcmlGckFPdG5tS3M/view?usp=sharing)
+![uml](https://drive.google.com/file/d/0B3ffHiqoMkygcmlGckFPdG5tS3M/view?usp=sharing)
